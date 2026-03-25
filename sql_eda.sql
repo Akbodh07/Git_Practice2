@@ -1,0 +1,1 @@
+SELECT product_id, Sum(total_amount) from sales.orders;
